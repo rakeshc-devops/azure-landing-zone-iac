@@ -1,0 +1,4 @@
+location            = "eastus"
+resource_group_name = "rg-lz-dev-network"
+vnet_name           = "DevSpokeVnet"
+address_space       = ["10.10.0.0/16"]

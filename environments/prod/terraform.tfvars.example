@@ -1,0 +1,4 @@
+location            = "eastus"
+resource_group_name = "rg-lz-prod-network"
+vnet_name           = "ProdVnet1"
+address_space       = ["10.30.0.0/16"]

@@ -1,0 +1,4 @@
+location            = "eastus"
+resource_group_name = "rg-lz-uat-network"
+vnet_name           = "QASpokeVnet"
+address_space       = ["10.20.0.0/16"]
